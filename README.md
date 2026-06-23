@@ -4,7 +4,7 @@ My personal developer portfolio website, where I showcase my projects, skills, a
 
 ## 🌐 Live Website
 
-https://portofolio.dgmastudios.com
+(https://giwrgosmpaos.dgmastudios.com)
 
 ## 📌 Features
 
