@@ -14,8 +14,18 @@
   <meta property="og:title" content="Giwrgos Mpaos | Web Developer">
   <meta property="og:description" content="Portfolio of Giwrgos Mpaos, web developer building modern responsive websites.">
   <meta property="og:image" content="https://portfolio.dgmastudios.com/public/images/me.jpg">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="400">
+  <meta property="og:image:alt" content="Portrait of Giwrgos Mpaos">
   <meta property="og:url" content="https://portfolio.dgmastudios.com">
   <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Giwrgos Mpaos | Web Developer">
+  <meta name="twitter:description" content="Portfolio of Giwrgos Mpaos, web developer building modern responsive websites.">
+  <meta name="twitter:image" content="https://portfolio.dgmastudios.com/public/images/me.jpg">
+
+  <meta name="author" content="Giwrgos Mpaos">
 
   <link rel="canonical" href="https://portfolio.dgmastudios.com">
 
@@ -24,9 +34,30 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fjalla+One&display=swap" rel="stylesheet">
-  <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
   <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
   <link rel="stylesheet" href="./public/style/app.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Giwrgos Mpaos",
+    "url": "https://portfolio.dgmastudios.com",
+    "image": "https://portfolio.dgmastudios.com/public/images/me.jpg",
+    "jobTitle": "Web Developer",
+    "email": "mailto:giwrgosmpaos@gmail.com",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of West Attica"
+    },
+    "knowsAbout": ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "React", "SQL", "PostgreSQL", "C", "C++"],
+    "sameAs": [
+      "https://github.com/DGMAStudio",
+      "https://www.linkedin.com/in/giwrgos-mpaos/"
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -79,7 +110,10 @@
 
   <section id="about-me">
     <div class="summary-card" data-reveal>
-      <img src="./public/images/me.jpg" loading="lazy" alt="Portrait of Giwrgos Mpaos"/>
+      <picture>
+        <source srcset="./public/images/me.webp" type="image/webp">
+        <img src="./public/images/me.jpg" loading="lazy" decoding="async" width="200" height="200" alt="Portrait of Giwrgos Mpaos"/>
+      </picture>
       <h2>About <span style="color:#3A7CA5;">Me</span></h2>
       <p>
         Hi—I’m Giwrgos Mpaos. I got into 👩‍💻 𝐰𝐞𝐛 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 to explore programming before university 
@@ -91,7 +125,10 @@
     </div>
     <div class="info-card" data-reveal>
       <div class="studies-card">
-        <img src="./public/images/uniwa.jpg" loading="lazy" alt="University of West Attica campus"/>
+        <picture>
+          <source srcset="./public/images/uniwa.webp" type="image/webp">
+          <img src="./public/images/uniwa.jpg" loading="lazy" decoding="async" width="100" height="100" alt="University of West Attica campus"/>
+        </picture>
         <h2>IT & Computer Engineering</h2>
         <h3>University of West Attica</h3>
         <small>Oct 2023 - Present</small>

@@ -62,8 +62,9 @@ body {
     #home h1 .line,
     .home-tagline,
     .home-buttons a,
-    .accent,
-    .scroll-cue { opacity: 1; transform: none; }
+    .accent { opacity: 1; transform: none; }
+
+    .scroll-cue { opacity: 1; transform: translateX(-50%); }
 }
 
 section {
@@ -258,8 +259,13 @@ section {
     gap: 8px;
     color: rgba(255,255,255,0.6);
     opacity: 0;
-    animation: heroRise 1s ease 1.1s forwards;
+    animation: scrollCueRise 1s ease 1.1s forwards;
     transition: color .25s ease;
+}
+
+@keyframes scrollCueRise {
+    from { opacity: 0; transform: translateX(-50%) translateY(20px); }
+    to   { opacity: 1; transform: translateX(-50%) translateY(0); }
 }
 
 .scroll-cue:hover { color: var(--white); }
